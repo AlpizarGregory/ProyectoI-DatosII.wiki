@@ -16,4 +16,5 @@ parte inferior de la pantalla, la cual es controlada por el jugador (la puede mo
 ##  d. Descripción detallada de los algoritmos desarrollados.
 
 ##  e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
+Bug #1: Bola traspasa bloque cuando choca con mas de un brick pero no se nota solo si se juega mucho.
 
