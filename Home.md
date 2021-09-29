@@ -1,9 +1,19 @@
-# Proyecto #1 Estructuras y bases de datos 2 / Documentacion Externa:
-### Estudiantes: Axel Cordero Martinez 2019052017
-###              Gregory Alpizar Cespedes 2020039796
+# Proyecto #1 - Crazy Breakout CE2103 - Algoritmos y Estructuras de Datos II  / Documentacion Externa:
+### Informacion
+Profesor:
+Luis Diego Noguera Mena
+Estudiantes: 
+Axel Cordero Martinez 2019052017
+Gregory Alpizar Cespedes 2020039796
 
 ##  a. Breve descripción del problema.
+Breakout es un videojuego que consiste en una barra ubicada en la 
+parte inferior de la pantalla, la cual es controlada por el jugador (la puede mover de izquierda a derecha) intentando no dejar que un balón de color blanco salga por la parte inferior de la pantalla. Cuando el balón hace contacto con una barra, el balón es rebotado en diferente ángulo y velocidad.
 ##  b. Diagrama de clases.
+
 ##  c. Descripción de las estructuras de datos desarrolladas.
+
 ##  d. Descripción detallada de los algoritmos desarrollados.
+
 ##  e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
+
