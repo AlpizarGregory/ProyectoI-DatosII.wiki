@@ -10,7 +10,7 @@ Gregory Alpizar Cespedes 2020039796
 Breakout es un videojuego que consiste en una barra ubicada en la 
 parte inferior de la pantalla, la cual es controlada por el jugador (la puede mover de izquierda a derecha) intentando no dejar que un balón de color blanco salga por la parte inferior de la pantalla. Cuando el balón hace contacto con una barra, el balón es rebotado en diferente ángulo y velocidad.
 ##  b. Diagrama de clases.
-![https://github.com/AlpizarGregory/ProyectoI-DatosII/blob/e137cc9f2260d1135fe06abc7d4605c97b72df94/DiagramaClasesBreakout.PNG](DiagramaBreakout.jpg)
+![](https://github.com/AlpizarGregory/ProyectoI-DatosII/blob/main/DiagramaClasesBreakout.PNG)(DiagramaBreakout.jpg)
 ##  c. Descripción de las estructuras de datos desarrolladas.
 Listas/Vectores: Se utilizaron para guardar como objetos los bricks
 Punteros: para llamar metodos para manipular los objetos Brick, Ball y Paddle.
