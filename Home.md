@@ -12,9 +12,11 @@ parte inferior de la pantalla, la cual es controlada por el jugador (la puede mo
 ##  b. Diagrama de clases.
 
 ##  c. Descripción de las estructuras de datos desarrolladas.
-
+Listas/Vectores: Se utilizaron para guardar como objetos los bricks
+Punteros: para llamar metodos para manipular los objetos Brick, Ball y Paddle.
 ##  d. Descripción detallada de los algoritmos desarrollados.
 
 ##  e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
 Bug #1: Bola traspasa bloque cuando choca con mas de un brick pero no se nota solo si se juega mucho.
+Bug #2: En el server, si la bola se pierde, la bola del cliente se queda bugeado.
 
